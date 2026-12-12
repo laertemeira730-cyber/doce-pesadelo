@@ -39,7 +39,7 @@ public class PesadeloEntity extends Monster {
                 .add(Attributes.KNOCKBACK_RESISTANCE, 0.6D);
     }
 
-    public static boolean checkPesadeloSpawnRules(EntityType<? extends Monster> type, net.minecraft.server.level.ServerLevelAccessor level,
+    public static boolean checkPesadeloSpawnRules(EntityType<? extends Monster> type, net.minecraft.world.level.ServerLevelAccessor level,
                                                   net.minecraft.world.entity.MobSpawnType spawnType,
                                                   net.minecraft.core.BlockPos pos, net.minecraft.util.RandomSource random) {
         return Monster.checkMonsterSpawnRules(type, level, spawnType, pos, random);
