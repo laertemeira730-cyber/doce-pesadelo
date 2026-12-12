@@ -1,0 +1,13 @@
+{
+  "itemGroup.docepesadelo.doce_pesadelo": "Doce Pesadelo",
+  "item.docepesadelo.doce": "Sweet Candy",
+  "item.docepesadelo.doce_maldito": "Cursed Candy",
+  "item.docepesadelo.pelucia_fofinho": "Fofinho Plush",
+  "item.docepesadelo.fofinho_spawn_egg": "Fofinho Spawn Egg",
+  "item.docepesadelo.pesadelo_spawn_egg": "Pesadelo Spawn Egg",
+  "block.docepesadelo.bloco_doce_mofado": "Moldy Candy Block",
+  "entity.docepesadelo.fofinho": "Fofinho",
+  "entity.docepesadelo.pesadelo": "Pesadelo",
+  "message.docepesadelo.cursed_candy": "The candy melts on your tongue... something heard you.",
+  "message.docepesadelo.moldy_block": "The mold stirs... you should not have broken that."
+}

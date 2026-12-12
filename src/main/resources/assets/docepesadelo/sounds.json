@@ -1,0 +1,74 @@
+{
+  "fofinho_ambient": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity/fox/ambient",
+        "stream": false
+      }
+    ]
+  },
+  "fofinho_hurt": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity/fox/hurt",
+        "stream": false
+      }
+    ]
+  },
+  "fofinho_death": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity/fox/death",
+        "stream": false
+      }
+    ]
+  },
+  "fofinho_tame": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity/fox/sniff",
+        "stream": false
+      }
+    ]
+  },
+  "pesadelo_ambient": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "minecraft:entity/warden/ambient",
+        "stream": false
+      }
+    ]
+  },
+  "pesadelo_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "minecraft:entity/warden/hurt",
+        "stream": false
+      }
+    ]
+  },
+  "pesadelo_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "minecraft:entity/warden/death",
+        "stream": false
+      }
+    ]
+  },
+  "transform_horror": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "minecraft:entity/warden/roar",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+bin/
+out/
+
+# Runs
+run/
+runs/
+eclipse/
+
+# Misc
+*.log

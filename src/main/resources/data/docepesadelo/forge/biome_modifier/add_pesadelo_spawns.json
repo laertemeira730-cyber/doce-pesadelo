@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#docepesadelo:fofo_biomes",
+  "spawners": [
+    {
+      "type": "docepesadelo:pesadelo",
+      "weight": 4,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

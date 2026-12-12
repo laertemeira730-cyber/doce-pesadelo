@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "docepesadelo:block/bloco_doce_mofado"
+  }
+}
