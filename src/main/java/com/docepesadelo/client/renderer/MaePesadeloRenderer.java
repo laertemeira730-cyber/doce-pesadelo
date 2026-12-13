@@ -9,12 +9,12 @@ import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.resources.ResourceLocation;
 
-public class MaePesadeloRenderer extends MobRenderer<MaePesadeloEntity, PesadeloModel> {
+public class MaePesadeloRenderer extends MobRenderer<MaePesadeloEntity, PesadeloModel<MaePesadeloEntity>> {
     private static final ResourceLocation TEXTURE =
             new ResourceLocation(DocePesadelo.MOD_ID, "textures/entity/mae_pesadelo.png");
 
     public MaePesadeloRenderer(EntityRendererProvider.Context context) {
-        super(context, new PesadeloModel(context.bakeLayer(ModelLayers.ZOMBIE)), 1.3F);
+        super(context, new PesadeloModel<>(context.bakeLayer(ModelLayers.ZOMBIE)), 1.3F);
     }
 
     @Override
