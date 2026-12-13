@@ -7,7 +7,37 @@
   "item.docepesadelo.pesadelo_spawn_egg": "Pesadelo Spawn Egg",
   "block.docepesadelo.bloco_doce_mofado": "Moldy Candy Block",
   "entity.docepesadelo.fofinho": "Fofinho",
+  "entity.docepesadelo.fofinho.reborn": "Reborn Fofinho",
   "entity.docepesadelo.pesadelo": "Pesadelo",
   "message.docepesadelo.cursed_candy": "The candy melts on your tongue... something heard you.",
-  "message.docepesadelo.moldy_block": "The mold stirs... you should not have broken that."
+  "message.docepesadelo.moldy_block": "The mold stirs... you should not have broken that.",
+  "message.docepesadelo.story_complete": "Story complete: Doce Pesadelo. You befriended the nightmare itself.",
+
+  "dialogue.docepesadelo.fofinho.intro.1": "Hey... hey! You're awake! I was right here, next to you, waiting for you to open your eyes.",
+  "dialogue.docepesadelo.fofinho.intro.2": "I am your Fofinho. I was born with you. And I will tell you right away: at night, I am not exactly... me.",
+  "dialogue.docepesadelo.fofinho.intro.3": "Quest 1: give me a Sweet Candy! Use it on my little paw. Candy makes me strong. And happy. Mostly happy.",
+
+  "dialogue.docepesadelo.fofinho.quest1_done": "HmmMMmm... delicious! You know, candy is like... good memories. And I need many good memories.",
+  "dialogue.docepesadelo.fofinho.quest2_start": "Quest 2: gather 5 Sweet Candies in your inventory. I can smell them from here. It's a warm smell.",
+  "dialogue.docepesadelo.fofinho.quest2_done": "Five candies! Did you save them all for me? No? That's fine. I keep things too. Things people forget.",
+  "dialogue.docepesadelo.fofinho.quest3_start": "Quest 3: stay with me until sunrise. If I change during the night... don't run. Running makes me want to chase.",
+  "dialogue.docepesadelo.fofinho.quest3_done": "You survived the night with me. Something moved inside me, but I held it back. This time.",
+  "dialogue.docepesadelo.fofinho.quest4_start": "Quest 4: you need to SEE the transformation. Don't try to stop it. I need you to see what I become... so you can remind me who I am.",
+  "dialogue.docepesadelo.fofinho.quest4_done": "Aaaargh... what... what am I doing here? Why are your hands shaking?",
+  "dialogue.docepesadelo.fofinho.quest5_start": "Quest 5: face the Pesadelo. Kill it. It is not cruelty — it is mercy. It is the only way I can be your soft friend forever.",
+  "dialogue.docepesadelo.fofinho.quest5_done": "You... killed the Pesadelo. The curse is broken. I will never become that thing again. I swear on your first candy.",
+
+  "dialogue.docepesadelo.fofinho.transform_scream": "DON'T LOOK — don't look — don't— ...hi. Why are you standing so far away from me?",
+  "dialogue.docepesadelo.fofinho.reborn": "I came back. I always come back. You brought me back from over there. Thank you. I think.",
+  "dialogue.docepesadelo.fofinho.owner_death": "No... no, no, no. Who will give me candy now? Who will remind me of who I am?",
+
+  "dialogue.docepesadelo.fofinho.day.0": "Hehe! Your hair is so soft. Have you ever slept with your nose in it? I have.",
+  "dialogue.docepesadelo.fofinho.day.1": "Candy? Please? I promise to keep your secrets inside my stuffing.",
+  "dialogue.docepesadelo.fofinho.day.2": "I like days. Everything is flat and soft on days.",
+  "dialogue.docepesadelo.fofinho.day.3": "Do you know how to sew? It's just... my stuffing sometimes comes out when I don't want it to.",
+
+  "dialogue.docepesadelo.fofinho.night.0": "Psst... do you hear it too? The ground chewing?",
+  "dialogue.docepesadelo.fofinho.night.1": "I have dreams. They have teeth.",
+  "dialogue.docepesadelo.fofinho.night.2": "Don't sleep too deeply tonight. I usually count your breaths. Today I won't stop at the good number.",
+  "dialogue.docepesadelo.fofinho.night.3": "The mold grows at night. It tells me things. I don't tell you because they are ugly things."
 }

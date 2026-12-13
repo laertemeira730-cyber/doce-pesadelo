@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "WDW"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:white_wool"
+    },
+    "D": {
+      "item": "docepesadelo:doce"
+    }
+  },
+  "result": {
+    "item": "docepesadelo:pelucia_fofinho",
+    "count": 1
+  }
+}

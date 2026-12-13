@@ -7,7 +7,37 @@
   "item.docepesadelo.pesadelo_spawn_egg": "Ovo de Spawn do Pesadelo",
   "block.docepesadelo.bloco_doce_mofado": "Bloco de Doce Mofado",
   "entity.docepesadelo.fofinho": "Fofinho",
+  "entity.docepesadelo.fofinho.reborn": "Fofinho Renascido",
   "entity.docepesadelo.pesadelo": "Pesadelo",
   "message.docepesadelo.cursed_candy": "O doce derrete na sua língua... algo te ouviu.",
-  "message.docepesadelo.moldy_block": "O mofo se mexe... você não deveria ter quebrado isso."
+  "message.docepesadelo.moldy_block": "O mofo se mexe... você não deveria ter quebrado isso.",
+  "message.docepesadelo.story_complete": "História completa: Doce Pesadelo. Você fez amizade com o próprio pesadelo.",
+
+  "dialogue.docepesadelo.fofinho.intro.1": "Ei... ei! Você acordou! Eu estava aqui, do seu lado, esperando você abrir os olhos.",
+  "dialogue.docepesadelo.fofinho.intro.2": "Eu sou o seu Fofinho. Eu nasci com você. E vou te avisar logo: à noite, eu não sou exatamente... eu.",
+  "dialogue.docepesadelo.fofinho.intro.3": "Missão 1: me dê um Doce Fofo! Aperte com ele na minha mãozinha. Doces me deixam forte. E felizes. Principalmente felizes.",
+
+  "dialogue.docepesadelo.fofinho.quest1_done": "HmmMMmm... que delícia! Sabe, doces são tipo... memórias boas. E eu preciso de muitas memórias boas.",
+  "dialogue.docepesadelo.fofinho.quest2_start": "Missão 2: junte 5 Doces Fofos no seu inventário. Eu sinto o cheiro deles daqui. É um cheiro... quente.",
+  "dialogue.docepesadelo.fofinho.quest2_done": "Cinco doces! Você guardou todos para mim? Não? Tudo bem. Eu guardo coisas também. Coisas que as pessoas esquecem.",
+  "dialogue.docepesadelo.fofinho.quest3_start": "Missão 3: fique comigo até o amanhecer. Se eu mudar durante a noite... não corra. Correr me dá vontade de perseguir.",
+  "dialogue.docepesadelo.fofinho.quest3_done": "Você sobreviveu à noite comigo. Algo se mexeu aqui dentro, mas eu segurei. Desta vez.",
+  "dialogue.docepesadelo.fofinho.quest4_start": "Missão 4: você precisa VER a transformação. Não tente impedir. Preciso que você veja o que eu viro... para depois me lembrar de quem eu sou.",
+  "dialogue.docepesadelo.fofinho.quest4_done": "Aaaargh... o que... o que eu estou fazendo aqui? Por que suas mãos estão tremendo?",
+  "dialogue.docepesadelo.fofinho.quest5_start": "Missão 5: enfrente o Pesadelo. Mate-o. Não é maldade — é misericórdia. É a única forma de eu voltar a ser seu fofo para sempre.",
+  "dialogue.docepesadelo.fofinho.quest5_done": "Você... matou o Pesadelo. A maldição se quebrou. Eu nunca mais vou virar aquilo. Juro pelo seu primeiro doce.",
+
+  "dialogue.docepesadelo.fofinho.transform_scream": "NÃO OLHE — não olhe — não— ...oi. Por que você está longe de mim?",
+  "dialogue.docepesadelo.fofinho.reborn": "Eu voltei. Eu sempre volto. Você me trouxe de volta do lado de lá. Obrigado. Acho.",
+  "dialogue.docepesadelo.fofinho.owner_death": "Não... não, não, não. Quem vai me dar doces agora? Quem vai me lembrar de quem eu sou?",
+
+  "dialogue.docepesadelo.fofinho.day.0": "Hihi! Seu cabelo é macio. Já dormiu com o nariz nele? Eu sim.",
+  "dialogue.docepesadelo.fofinho.day.1": "Doce? Por favor? Eu prometo guardar o segredo de você no meu enchimento.",
+  "dialogue.docepesadelo.fofinho.day.2": "Eu gosto de dias. Tudo é plano e fofo nos dias.",
+  "dialogue.docepesadelo.fofinho.day.3": "Você sabe costurar? É que... meu enchimento às vezes sai quando eu não quero.",
+
+  "dialogue.docepesadelo.fofinho.night.0": "Psiu... você ouve isso também? O chão mastigando?",
+  "dialogue.docepesadelo.fofinho.night.1": "Eu tenho sonhos. Eles têm dentes.",
+  "dialogue.docepesadelo.fofinho.night.2": "Não durma fundo hoje. Eu costumo contar as suas respirações. Hoje não vou parar no número bom.",
+  "dialogue.docepesadelo.fofinho.night.3": "O mofo cresce à noite. Ele me diz coisas. Eu não conto para você porque são coisas feias."
 }

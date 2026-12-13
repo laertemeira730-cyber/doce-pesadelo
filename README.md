@@ -8,11 +8,32 @@ cuidado: um Fofinho pode se corromper e virar o **Pesadelo**, uma criatura alta 
 com olhos brilhantes que caça jogadores e aplica **Escuridão**. De dia, o Pesadelo volta
 a ser um Fofinho inofensivo.
 
+## História e missões 📖
+
+O **Fofinho nasce com você**: no primeiro login do mundo, ele aparece ao seu lado,
+já domesticado, e começa a falar com você. Os diálogos são de mão única — ele fala,
+você não pode responder (e talvez seja melhor assim).
+
+A cadeia de missões, progressiva e perturbadora:
+
+1. **Primeira Amizade** — dê um Doce Fofo ao Fofinho
+2. **Doce Tesouro** — junte 5 Doces Fofos no inventário
+3. **A Primeira Noite** — sobreviva a uma noite ao lado dele
+4. **O Que Eu Viro** — testemunhe uma transformação
+5. **Misericórdia** — mate o Pesadelo... que pode ser o seu próprio Fofinho
+
+Ao terminar, a maldição se quebra: Fofinhos domesticados nunca mais se transformam
+à noite, e um **Fofinho Renascido** aparece no lugar do Pesadelo derrotado. Recompensa:
+Pelúcia do Fofinho + 8 Doces Fofos.
+
+O progresso é salvo por jogador (sobrevive a relogins). Se perder seu Fofinho,
+fabrique uma nova Pelúcia: 6 lãs brancas + 1 Doce Fofo.
+
 ## Conteúdo
 
 | Item / Entidade | Descrição |
 |---|---|
-| **Fofinho** | Criatura fofo e passiva; doméstique com Doce Fofo; spawna de dia em campos e florestas |
+| **Fofinho** | Criatura fofa e falante; nasce com você no início do mundo; conduz a história por missões |
 | **Pesadelo** | Monstro hostil; aplica Escuridão ao atacar; spawna à noite; vira Fofinho de dia |
 | **Doce Fofo** | Comida rápida; domestica Fofinhos |
 | **Doce Maldito** | Comer à noite invoca um Pesadelo e aplica Escuridão |

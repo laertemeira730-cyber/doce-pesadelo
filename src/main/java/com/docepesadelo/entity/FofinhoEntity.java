@@ -4,8 +4,11 @@ import com.docepesadelo.Config;
 import com.docepesadelo.registry.ModEntities;
 import com.docepesadelo.registry.ModItems;
 import com.docepesadelo.registry.ModSounds;
+import com.docepesadelo.story.FofinhoDialogue;
+import com.docepesadelo.story.QuestManager;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.Difficulty;
@@ -14,6 +17,7 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.AgeableMob;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.TamableAnimal;
@@ -38,8 +42,12 @@ import javax.annotation.Nullable;
 public class FofinhoEntity extends TamableAnimal {
     private static final Ingredient CANDY = Ingredient.of(ModItems.DOCE.get());
 
+    private boolean wasNight = false;
+    private int dialogueDelay;
+
     public FofinhoEntity(EntityType<? extends TamableAnimal> type, Level level) {
         super(type, level);
+        this.dialogueDelay = 4800 + this.random.nextInt(9600);
     }
 
     public static AttributeSupplier.Builder createAttributes() {
@@ -68,9 +76,49 @@ public class FofinhoEntity extends TamableAnimal {
     @Override
     public void aiStep() {
         super.aiStep();
-        if (!this.level().isClientSide && this.level().isNight()
+        if (this.level().isClientSide) {
+            return;
+        }
+        boolean night = this.level().isNight();
+        this.tickStory(night);
+        if (night && !this.isProtectedFromTransformation()
                 && this.random.nextInt(Config.transformChance()) == 0) {
             transformIntoPesadelo();
+        }
+    }
+
+    private boolean isProtectedFromTransformation() {
+        return this.isTame()
+                && this.getOwner() instanceof ServerPlayer owner
+                && QuestManager.isStoryDone(owner);
+    }
+
+    private void tickStory(boolean night) {
+        if (!this.isTame() || !(this.getOwner() instanceof ServerPlayer owner)) {
+            this.wasNight = night;
+            return;
+        }
+
+        if (night && !this.wasNight) {
+            FofinhoDialogue.send(owner, this,
+                    FofinhoDialogue.AMBIENT_NIGHT[this.random.nextInt(FofinhoDialogue.AMBIENT_NIGHT.length)]);
+            if (QuestManager.getStage(owner) == QuestManager.STAGE_SURVIVE_NIGHT) {
+                owner.getPersistentData().putInt(QuestManager.NIGHT_FLAG, 1);
+            }
+        } else if (!night && this.wasNight
+                && QuestManager.getStage(owner) == QuestManager.STAGE_SURVIVE_NIGHT
+                && owner.getPersistentData().getInt(QuestManager.NIGHT_FLAG) == 1) {
+            owner.getPersistentData().putInt(QuestManager.NIGHT_FLAG, 0);
+            QuestManager.completeQuest(owner, this);
+        }
+        this.wasNight = night;
+
+        if (--this.dialogueDelay <= 0) {
+            FofinhoDialogue.sendRandom(owner, this,
+                    night ? FofinhoDialogue.AMBIENT_NIGHT : FofinhoDialogue.AMBIENT_DAY);
+            this.dialogueDelay = night
+                    ? 2400 + this.random.nextInt(4800)
+                    : 4800 + this.random.nextInt(9600);
         }
     }
 
@@ -90,6 +138,14 @@ public class FofinhoEntity extends TamableAnimal {
                     20, 0.3D, 0.4D, 0.3D, 0.02D);
             server.playSound(null, this.blockPosition(), ModSounds.TRANSFORM_HORROR.get(),
                     SoundSource.HOSTILE, 1.0F, 1.0F);
+            FofinhoDialogue.sendToNearby(server, this, 24.0D,
+                    "dialogue.docepesadelo.fofinho.transform_scream");
+            for (ServerPlayer player : server.players()) {
+                if (player.distanceToSqr(this) <= 24.0D * 24.0D
+                        && QuestManager.getStage(player) == QuestManager.STAGE_WITNESS_TRANSFORM) {
+                    QuestManager.completeQuest(player, null);
+                }
+            }
         }
         this.discard();
     }
@@ -107,6 +163,22 @@ public class FofinhoEntity extends TamableAnimal {
                             SoundSource.NEUTRAL, 0.8F, 1.4F);
                 }
                 if (!player.getAbilities().instabuild) {
+                    stack.shrink(1);
+                }
+            }
+            return InteractionResult.sidedSuccess(this.level().isClientSide);
+        }
+        if (stack.is(ModItems.DOCE.get()) && this.isTame() && this.isOwnedBy(player)) {
+            if (!this.level().isClientSide) {
+                this.heal(4.0F);
+                this.level().broadcastEntityEvent(this, (byte) 7);
+                if (player instanceof ServerPlayer serverPlayer
+                        && QuestManager.getStage(serverPlayer) == QuestManager.STAGE_FEED_CANDY) {
+                    if (!player.getAbilities().instabuild) {
+                        stack.shrink(1);
+                    }
+                    QuestManager.completeQuest(serverPlayer, this);
+                } else if (!player.getAbilities().instabuild) {
                     stack.shrink(1);
                 }
             }
