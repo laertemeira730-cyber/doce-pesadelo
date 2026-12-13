@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "item": "docepesadelo:doce_maldito"
+    },
+    {
+      "item": "docepesadelo:doce_maldito"
+    }
+  ],
+  "result": {
+    "item": "docepesadelo:chave_pesadelo",
+    "count": 1
+  }
+}

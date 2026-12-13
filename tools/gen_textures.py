@@ -187,11 +187,72 @@ def gen_logo():
               128, 128, px)
 
 
+def gen_mae():
+    rng = random.Random(99)
+    px = canvas(64, 64)
+    MAE_DARKS = [(43, 10, 51), (58, 14, 66), (34, 8, 42), (70, 20, 80)]
+    noise_fill(px, 0, 0, 64, 16, MAE_DARKS, rng)     # cabeça + chapéu
+    noise_fill(px, 0, 16, 16, 32, MAE_DARKS, rng)    # perna direita
+    noise_fill(px, 16, 16, 40, 32, MAE_DARKS, rng)   # corpo
+    noise_fill(px, 40, 16, 56, 32, MAE_DARKS, rng)   # braço direito
+    noise_fill(px, 0, 32, 16, 48, MAE_DARKS, rng)    # perna esquerda
+    noise_fill(px, 32, 32, 48, 48, MAE_DARKS, rng)   # braço esquerdo
+    # coroa de doces derretidos
+    for x in range(8, 24, 2):
+        px[0][x] = (255, 42, 60, 255)
+        px[1][x] = (140, 20, 34, 255)
+    # quatro olhos magenta brilhando
+    for ex in (9, 12, 14, 9):
+        pass
+    px[11][9] = (255, 60, 220, 255)
+    px[11][10] = (255, 200, 250, 255)
+    px[11][13] = (255, 60, 220, 255)
+    px[11][14] = (255, 200, 250, 255)
+    px[13][9] = (255, 60, 220, 255)
+    px[13][14] = (255, 60, 220, 255)
+    # boca larga rasgada
+    for x in range(9, 15):
+        px[14][x] = (90, 6, 18, 255)
+    # costuras rosas no corpo
+    for y in range(17, 31, 3):
+        px[y][27] = (236, 150, 183, 255)
+    write_png(os.path.join(OUT, "textures", "entity", "mae_pesadelo.png"), 64, 64, px)
+
+
+def gen_chave():
+    px = canvas(16, 16)
+    GOLD = (222, 170, 60, 255)
+    GOLD_DARK = (160, 115, 35, 255)
+    PINK = (255, 120, 190, 255)
+    # arco da chave
+    for x, y in ((5, 2), (6, 1), (7, 1), (8, 1), (9, 2), (10, 3), (10, 4), (9, 5), (8, 5),
+                 (7, 5), (6, 5), (5, 5), (4, 4), (4, 3), (5, 2)):
+        px[y][x] = GOLD
+    px[3][6] = (0, 0, 0, 0)
+    px[3][7] = (0, 0, 0, 0)
+    px[3][8] = (0, 0, 0, 0)
+    # haste diagonal
+    for i in range(6):
+        px[6 + i][10 - i] = GOLD_DARK
+    # dentes
+    px[11][4] = GOLD
+    px[12][3] = GOLD
+    px[12][5] = GOLD
+    px[13][6] = GOLD
+    # gema rosa
+    px[3][7] = PINK
+    px[3][8] = PINK
+    px[2][7] = PINK
+    write_png(os.path.join(OUT, "textures", "item", "chave_pesadelo.png"), 16, 16, px)
+
+
 gen_fofinho()
 gen_pesadelo()
 gen_item_doce("doce.png", (242, 167, 195, 255), (255, 255, 255, 255))
 gen_item_doce("doce_maldito.png", DARK_PURPLE, (255, 80, 90, 255), dark=True)
 gen_pelucia()
 gen_bloco()
+gen_mae()
+gen_chave()
 gen_logo()
 print("Texturas geradas com sucesso.")

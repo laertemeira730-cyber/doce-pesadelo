@@ -18,6 +18,7 @@ public class CommonEvents {
     public static void onEntityAttributes(EntityAttributeCreationEvent event) {
         event.put(ModEntities.FOFINHO.get(), FofinhoEntity.createAttributes().build());
         event.put(ModEntities.PESADELO.get(), PesadeloEntity.createAttributes().build());
+        event.put(ModEntities.MAE_PESADELO.get(), com.docepesadelo.entity.MaePesadeloEntity.createAttributes().build());
     }
 
     @SubscribeEvent
@@ -29,6 +30,10 @@ public class CommonEvents {
         event.register(ModEntities.PESADELO.get(), SpawnPlacements.Type.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 PesadeloEntity::checkPesadeloSpawnRules,
+                SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(ModEntities.MAE_PESADELO.get(), SpawnPlacements.Type.ON_GROUND,
+                Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                com.docepesadelo.entity.MaePesadeloEntity::checkMaeSpawnRules,
                 SpawnPlacementRegisterEvent.Operation.REPLACE);
     }
 }

@@ -4,15 +4,10 @@ import com.docepesadelo.DocePesadelo;
 import com.docepesadelo.entity.FofinhoEntity;
 import com.docepesadelo.entity.PesadeloEntity;
 import com.docepesadelo.registry.ModEntities;
-import com.docepesadelo.registry.ModItems;
 import com.docepesadelo.story.FofinhoDialogue;
 import com.docepesadelo.story.QuestManager;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.entity.item.ItemEntity;
-import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.ItemStack;
-import net.minecraftforge.event.entity.item.EntityItemPickupEvent;
 import net.minecraftforge.event.entity.living.LivingDeathEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -44,23 +39,6 @@ public class GameEvents {
         FofinhoDialogue.send(player, fofinho, "dialogue.docepesadelo.fofinho.intro.1");
         FofinhoDialogue.send(player, fofinho, "dialogue.docepesadelo.fofinho.intro.2");
         FofinhoDialogue.send(player, fofinho, "dialogue.docepesadelo.fofinho.intro.3");
-    }
-
-    @SubscribeEvent
-    public static void onItemPickup(EntityItemPickupEvent event) {
-        Player player = event.getEntity();
-        ItemStack stack = event.getItem().getItem();
-        if (player.level().isClientSide
-                || QuestManager.getStage(player) != QuestManager.STAGE_COLLECT_CANDIES
-                || !stack.is(ModItems.DOCE.get())) {
-            return;
-        }
-        int count = player.getPersistentData().getInt(QuestManager.CANDY_COUNT) + stack.getCount();
-        player.getPersistentData().putInt(QuestManager.CANDY_COUNT, count);
-        if (count >= QuestManager.CANDIES_NEEDED && player instanceof ServerPlayer serverPlayer) {
-            player.getPersistentData().putInt(QuestManager.CANDY_COUNT, 0);
-            QuestManager.completeQuest(serverPlayer, null);
-        }
     }
 
     @SubscribeEvent

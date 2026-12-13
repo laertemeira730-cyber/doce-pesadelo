@@ -2,6 +2,7 @@ package com.docepesadelo.registry;
 
 import com.docepesadelo.DocePesadelo;
 import com.docepesadelo.entity.FofinhoEntity;
+import com.docepesadelo.entity.MaePesadeloEntity;
 import com.docepesadelo.entity.PesadeloEntity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
@@ -24,4 +25,11 @@ public class ModEntities {
                     .sized(0.8F, 2.4F)
                     .clientTrackingRange(10)
                     .build("pesadelo"));
+
+    public static final RegistryObject<EntityType<MaePesadeloEntity>> MAE_PESADELO = ENTITIES.register("mae_pesadelo",
+            () -> EntityType.Builder.of(MaePesadeloEntity::new, MobCategory.MONSTER)
+                    .sized(1.4F, 3.4F)
+                    .clientTrackingRange(12)
+                    .fireImmune()
+                    .build("mae_pesadelo"));
 }

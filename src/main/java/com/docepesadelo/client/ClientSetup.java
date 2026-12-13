@@ -27,5 +27,6 @@ public class ClientSetup {
     public static void onRegisterRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(ModEntities.FOFINHO.get(), FofinhoRenderer::new);
         event.registerEntityRenderer(ModEntities.PESADELO.get(), PesadeloRenderer::new);
+        event.registerEntityRenderer(ModEntities.MAE_PESADELO.get(), com.docepesadelo.client.renderer.MaePesadeloRenderer::new);
     }
 }

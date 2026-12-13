@@ -3,7 +3,7 @@
     "category": "neutral",
     "sounds": [
       {
-        "name": "minecraft:entity/fox/ambient",
+        "name": "docepesadelo:fofinho_ambient",
         "stream": false
       }
     ]
@@ -12,7 +12,7 @@
     "category": "neutral",
     "sounds": [
       {
-        "name": "minecraft:entity/fox/hurt",
+        "name": "docepesadelo:fofinho_hurt",
         "stream": false
       }
     ]
@@ -21,7 +21,7 @@
     "category": "neutral",
     "sounds": [
       {
-        "name": "minecraft:entity/fox/death",
+        "name": "docepesadelo:fofinho_death",
         "stream": false
       }
     ]
@@ -30,7 +30,7 @@
     "category": "neutral",
     "sounds": [
       {
-        "name": "minecraft:entity/fox/sniff",
+        "name": "docepesadelo:fofinho_tame",
         "stream": false
       }
     ]
@@ -39,7 +39,7 @@
     "category": "hostile",
     "sounds": [
       {
-        "name": "minecraft:entity/warden/ambient",
+        "name": "docepesadelo:pesadelo_ambient",
         "stream": false
       }
     ]
@@ -48,7 +48,7 @@
     "category": "hostile",
     "sounds": [
       {
-        "name": "minecraft:entity/warden/hurt",
+        "name": "docepesadelo:pesadelo_hurt",
         "stream": false
       }
     ]
@@ -57,7 +57,7 @@
     "category": "hostile",
     "sounds": [
       {
-        "name": "minecraft:entity/warden/death",
+        "name": "docepesadelo:pesadelo_death",
         "stream": false
       }
     ]
@@ -66,7 +66,34 @@
     "category": "hostile",
     "sounds": [
       {
-        "name": "minecraft:entity/warden/roar",
+        "name": "docepesadelo:transform_horror",
+        "stream": true
+      }
+    ]
+  },
+  "whisper": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "docepesadelo:whisper",
+        "stream": false
+      }
+    ]
+  },
+  "step_creep": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "docepesadelo:step_creep",
+        "stream": false
+      }
+    ]
+  },
+  "mae_roar": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "docepesadelo:mae_roar",
         "stream": true
       }
     ]

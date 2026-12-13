@@ -35,11 +35,18 @@ public class ModItems {
     public static final RegistryObject<Item> PELUCIA_FOFINHO = ITEMS.register("pelucia_fofinho",
             () -> new PeluciaItem(new Item.Properties().stacksTo(1)));
 
+    public static final RegistryObject<Item> CHAVE_PESADELO = ITEMS.register("chave_pesadelo",
+            () -> new com.docepesadelo.item.ChavePesadeloItem(
+                    new Item.Properties().stacksTo(1).rarity(net.minecraft.world.item.Rarity.EPIC)));
+
     public static final RegistryObject<Item> FOFINHO_SPAWN_EGG = ITEMS.register("fofinho_spawn_egg",
             () -> new ForgeSpawnEggItem(() -> ModEntities.FOFINHO.get(), 0xF2A7C3, 0xFFF0F5, new Item.Properties()));
 
     public static final RegistryObject<Item> PESADELO_SPAWN_EGG = ITEMS.register("pesadelo_spawn_egg",
             () -> new ForgeSpawnEggItem(() -> ModEntities.PESADELO.get(), 0x1C1024, 0xFF2A3C, new Item.Properties()));
+
+    public static final RegistryObject<Item> MAE_PESADELO_SPAWN_EGG = ITEMS.register("mae_pesadelo_spawn_egg",
+            () -> new ForgeSpawnEggItem(() -> ModEntities.MAE_PESADELO.get(), 0x2B0A33, 0xFF2A3C, new Item.Properties()));
 
     public static final RegistryObject<Item> BLOCO_DOCE_MOFADO = ITEMS.register("bloco_doce_mofado",
             () -> new BlockItem(ModBlocks.BLOCO_DOCE_MOFADO.get(), new Item.Properties()));

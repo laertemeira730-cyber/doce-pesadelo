@@ -1,5 +1,6 @@
 package com.docepesadelo.story;
 
+import com.docepesadelo.entity.FofinhoEntity;
 import com.docepesadelo.registry.ModItems;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;

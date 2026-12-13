@@ -19,6 +19,9 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> PESADELO_HURT = register("pesadelo_hurt");
     public static final RegistryObject<SoundEvent> PESADELO_DEATH = register("pesadelo_death");
     public static final RegistryObject<SoundEvent> TRANSFORM_HORROR = register("transform_horror");
+    public static final RegistryObject<SoundEvent> WHISPER = register("whisper");
+    public static final RegistryObject<SoundEvent> STEP_CREEP = register("step_creep");
+    public static final RegistryObject<SoundEvent> MAE_ROAR = register("mae_roar");
 
     private static RegistryObject<SoundEvent> register(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(

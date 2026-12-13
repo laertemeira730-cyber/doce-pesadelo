@@ -8,6 +8,32 @@ cuidado: um Fofinho pode se corromper e virar o **Pesadelo**, uma criatura alta 
 com olhos brilhantes que caça jogadores e aplica **Escuridão**. De dia, o Pesadelo volta
 a ser um Fofinho inofensivo.
 
+## A Mãe Pesadelo 👑
+
+A origem de todos os Fofinhos. Para invocá-la: à noite, use um **Doce Maldito**
+em um **Bloco de Doce Mofado**. Ela tem 160 de vida, barra de boss, teleporta
+para trás de você, aplica Escuridão e Fraqueza e invoca Pesadelos. Recompensas:
+Pelúcia, Doces Malditos e a chance de uma **Chave do Pesadelo**.
+
+## A Dimensão do Pesadelo 🌍
+
+Um mundo ao contrário: campos de flores eternamente crepusculares, cheios de
+Fofinhos... que se transformam sem parar, porque ali a noite nunca acaba.
+Fabrique a **Chave do Pesadelo** (2 Doces Malditos + Pérola de Ender) e use-a
+para entrar e sair. Sua posição de retorno é lembrada.
+
+## Eventos de terror 🌫️
+
+À noite, aleatoriamente: sussurros atrás de você, passos que não são seus,
+e **olhos na escuridão**. Configurável em `docepesadelo-common.toml`
+(`horror.enabled` e `horror.intervalSeconds`).
+
+## Sons e texturas 100% customizados 🎧
+
+Todos os sons (chiados fofos, rosnados, sussurros, o rugido da Mãe) são
+sintetizados do zero por `tools/gen_sounds.py` — nenhum som do vanilla.
+Texturas também são 100% originais, geradas por `tools/gen_textures.py`.
+
 ## História e missões 📖
 
 O **Fofinho nasce com você**: no primeiro login do mundo, ele aparece ao seu lado,

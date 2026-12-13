@@ -20,9 +20,11 @@ public class ModCreativeTabs {
                         output.accept(ModItems.DOCE.get());
                         output.accept(ModItems.DOCE_MALDITO.get());
                         output.accept(ModItems.PELUCIA_FOFINHO.get());
+                        output.accept(ModItems.CHAVE_PESADELO.get());
                         output.accept(ModItems.BLOCO_DOCE_MOFADO.get());
                         output.accept(ModItems.FOFINHO_SPAWN_EGG.get());
                         output.accept(ModItems.PESADELO_SPAWN_EGG.get());
+                        output.accept(ModItems.MAE_PESADELO_SPAWN_EGG.get());
                     })
                     .build());
 }

@@ -44,10 +44,12 @@ public class FofinhoEntity extends TamableAnimal {
 
     private boolean wasNight = false;
     private int dialogueDelay;
+    private int candyScanDelay;
 
     public FofinhoEntity(EntityType<? extends TamableAnimal> type, Level level) {
         super(type, level);
         this.dialogueDelay = 4800 + this.random.nextInt(9600);
+        this.candyScanDelay = 100;
     }
 
     public static AttributeSupplier.Builder createAttributes() {
@@ -112,6 +114,20 @@ public class FofinhoEntity extends TamableAnimal {
             QuestManager.completeQuest(owner, this);
         }
         this.wasNight = night;
+
+        if (QuestManager.getStage(owner) == QuestManager.STAGE_COLLECT_CANDIES
+                && --this.candyScanDelay <= 0) {
+            this.candyScanDelay = 100;
+            int candies = 0;
+            for (ItemStack stack : owner.getInventory().items) {
+                if (stack.is(ModItems.DOCE.get())) {
+                    candies += stack.getCount();
+                }
+            }
+            if (candies >= QuestManager.CANDIES_NEEDED) {
+                QuestManager.completeQuest(owner, this);
+            }
+        }
 
         if (--this.dialogueDelay <= 0) {
             FofinhoDialogue.sendRandom(owner, this,
